@@ -1,0 +1,60 @@
+# Build artifacts
+*.o
+*.a
+*.so
+*.dylib
+*.lo
+*.la
+*.lai
+*.Plo
+*.Po
+*.libs/
+.deps/
+.dirstamp
+
+# Autotools generated
+Makefile
+/configure
+/config.h
+/config.log
+/config.status
+/config.cache
+/stamp-h1
+/aclocal.m4
+/autom4te.cache/
+compile
+depcomp
+install-sh
+missing
+ylwrap
+config.guess
+config.sub
+config.rpath
+mkinstalldirs
+INSTALL
+
+# Generated binaries
+src/x64
+src/x64sc
+src/x128
+src/xvic
+src/xpet
+src/xplus4
+src/xcbm2
+src/xcbm5x0
+src/xscpu64
+
+# macOS
+.DS_Store
+*.dSYM/
+
+# Generated documentation
+doc/html/
+doc/pdf/
+
+# IDE
+*.xcodeproj/
+*.xcworkspace/
+.xcode.env
+build/
+DerivedData/
